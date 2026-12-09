@@ -34,6 +34,10 @@
     "DEV-01D3F56C01": {
       "login_key": "MAHDI",
       "active": true
+},
+    "DEV-05D3C449D8": {
+      "login_key": "MAHDI",
+      "active": true
     }
   }
 }
