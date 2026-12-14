@@ -46,6 +46,10 @@
     "DEV-69771F4DAA": {
       "login_key": "MAHDI",
       "active": true
+},
+    "DEV-3E3ECB073F": {
+      "login_key": "MAHDI",
+      "active": true
     }
   }
 }
