@@ -70,6 +70,10 @@
     "DEV-E4AB1B305B": {
       "login_key": "MAHDI",
       "active": true
+},
+    "DEV-82A699286B": {
+      "login_key": "MAHDI",
+      "active": true
     }
   }
 }
