@@ -62,6 +62,10 @@
     "DEV-0FE726BE09": {
       "login_key": "MAHDI",
       "active": true
+},
+    "DEV-7CA56973F0": {
+      "login_key": "MAHDI",
+      "active": true
     }
   }
 }
